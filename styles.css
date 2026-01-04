@@ -1,0 +1,74 @@
+.container {
+  background-color: gray;
+  width: 90%;
+  height: 90vh;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+}
+
+.wideDev {
+  background-color: darkblue;
+  width: 100%;
+  height: 200px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  border: 2px solid black;
+}
+
+.card {
+  width: 300px;
+  height: 300px;
+  background-color: red;
+}
+
+.items {
+  background-color: rgb(41, 41, 41);
+  width: 90%;
+  height: 90vh;
+  padding: 50px;
+
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.itemt {
+  width: 250px;
+  height: 250px;
+  background-color: red;
+}
+
+.elements {
+  border: 5px solid black;
+  width: 90%;
+  height: 90vh;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+}
+
+.element {
+  width: 250px;
+  height: 250px;
+  background-color: rgb(0, 204, 255);
+}
+
+.wide {
+  width: 100%;
+  height: 100%;
+  grid-column-start: 1;
+  grid-column-end: 3;
+  background-color: red;
+}
+
+@media (max-width: 892px) {
+  .wide {
+    grid-column-start: 1;
+    grid-column-end: 2;
+  }
+}

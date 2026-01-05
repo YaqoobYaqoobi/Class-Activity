@@ -1,0 +1,43 @@
+section{
+    margin: auto;
+    width: 80%;
+}
+.first-div{
+    
+}
+.logo{
+    width: 5%;
+}
+.text-one{
+    font-size:x-large;
+}
+.text-tow{
+    font-size: xx-small;
+}
+@media(max-width:412px){
+    
+    .text-one{
+        font-size: xx-small;
+
+    }
+    .text-tow{
+        color: red;
+        font-size: 0.4em;
+    }
+    .logo{
+        border-radius: 50%;
+    }
+}
+@media(max-width:883) {
+
+     .text-one{
+        font-size: xx-small;
+    }
+    .text-tow{
+        color: rgb(12, 195, 6);
+        font-size: 2em;
+    }
+    .logo{
+        border-radius: 20%;
+    }
+}
